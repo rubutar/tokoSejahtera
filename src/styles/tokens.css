@@ -1,0 +1,61 @@
+/* Token desain Sejahtera Besi — lihat docs/DESIGN_SYSTEM.md. Impor dari src/app/globals.css. */
+:root {
+  --canvas: #E9EBEE;
+  --surface: #FFFFFF;
+  --surface-sub: #F4F5F7;
+  --line: #D3D7DC;
+  --line-soft: #E7EAED;
+
+  --text: #1B1F24;
+  --text-2: #5B636D;
+  --text-3: #8A929B;
+
+  --accent: #F2C230;
+  --accent-hover: #E0B021;
+  --on-accent: #1B1F24;
+
+  --side: #1E2226;
+  --side-hi: #2B3036;
+  --side-text: #C5CBD2;
+  --side-mute: #7D8790;
+
+  --warn: #B54708;
+  --danger: #B42318;
+  --danger-bg: #FEF3F2;
+  --danger-line: #F5C2BC;
+  --ok: #2E7D32;
+  --highlight: #FFF8E1;
+
+  --seg-on: #3F4851;
+  --seg-off: #DDE1E5;
+
+  --chart-1: #2E5C8A;
+  --chart-2: #2F855A;
+  --chart-3: #6B21A8;
+  --chart-4: #0E7490;
+  --chart-5: #475569;
+
+  --radius-ctl: 6px;
+  --radius-card: 8px;
+  --h-ctl: 40px;
+  --h-row: 52px;
+  --w-sidebar: 232px;
+  --w-drawer: 480px;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 13.5px;
+  line-height: 20px;
+}
+
+.num { font-family: var(--font-mono), ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+@media print {
+  body { background: #fff; }
+  [data-noprint] { display: none !important; }
+}

@@ -1,0 +1,11 @@
+kode,nama,kategori,satuan,harga_beli,harga_jual,stok_awal,stok_minimum
+BRG-001,Semen Merdeka 50 kg,Bahan struktural,sak,61000,68000,412,150
+BRG-002,Bata ringan,Bahan dinding,m2,82000,92000,38,40
+BRG-003,Besi beton polos 6 mm,Bahan struktural,batang,28500,32500,260,100
+BRG-004,Keramik 40x40 putih,Bahan finishing,dus,51000,58000,0,20
+BRG-005,Triplek 3 mm,Bahan finishing,lembar,42000,48000,64,30
+BRG-006,Paku 7 cm,Perkakas & pengikat,kg,18000,21000,45,20
+BRG-007,Kawat bendrat,Perkakas & pengikat,rol,23500,27000,12,15
+BRG-008,Pasir beton,Bahan struktural,m3,280000,310000,9,5
+BRG-009,Pipa PVC 3/4 inci,Pipa & sanitasi,batang,31000,36000,80,25
+BRG-010,Cat tembok 5 kg putih,Bahan finishing,galon,118000,135000,22,10

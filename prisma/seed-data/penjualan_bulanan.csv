@@ -1,0 +1,121 @@
+kode_barang,nama_barang,satuan,periode,jumlah_terjual
+BRG-001,Semen Merdeka 50 kg,sak,2022-01,1989
+BRG-001,Semen Merdeka 50 kg,sak,2022-02,1860
+BRG-001,Semen Merdeka 50 kg,sak,2022-03,1936
+BRG-001,Semen Merdeka 50 kg,sak,2022-04,1849
+BRG-001,Semen Merdeka 50 kg,sak,2022-05,1713
+BRG-001,Semen Merdeka 50 kg,sak,2022-06,1698
+BRG-001,Semen Merdeka 50 kg,sak,2022-07,1649
+BRG-001,Semen Merdeka 50 kg,sak,2022-08,1810
+BRG-001,Semen Merdeka 50 kg,sak,2022-09,1860
+BRG-001,Semen Merdeka 50 kg,sak,2022-10,1658
+BRG-001,Semen Merdeka 50 kg,sak,2022-11,1696
+BRG-001,Semen Merdeka 50 kg,sak,2022-12,2137
+BRG-001,Semen Merdeka 50 kg,sak,2023-01,2390
+BRG-001,Semen Merdeka 50 kg,sak,2023-02,1765
+BRG-001,Semen Merdeka 50 kg,sak,2023-03,1808
+BRG-001,Semen Merdeka 50 kg,sak,2023-04,1657
+BRG-001,Semen Merdeka 50 kg,sak,2023-05,1543
+BRG-001,Semen Merdeka 50 kg,sak,2023-06,1805
+BRG-001,Semen Merdeka 50 kg,sak,2023-07,1612
+BRG-001,Semen Merdeka 50 kg,sak,2023-08,1654
+BRG-001,Semen Merdeka 50 kg,sak,2023-09,1719
+BRG-001,Semen Merdeka 50 kg,sak,2023-10,1827
+BRG-001,Semen Merdeka 50 kg,sak,2023-11,1932
+BRG-001,Semen Merdeka 50 kg,sak,2023-12,2113
+BRG-002,Bata ringan,m2,2022-01,354
+BRG-002,Bata ringan,m2,2022-02,332
+BRG-002,Bata ringan,m2,2022-03,307
+BRG-002,Bata ringan,m2,2022-04,293
+BRG-002,Bata ringan,m2,2022-05,312
+BRG-002,Bata ringan,m2,2022-06,275
+BRG-002,Bata ringan,m2,2022-07,327
+BRG-002,Bata ringan,m2,2022-08,316
+BRG-002,Bata ringan,m2,2022-09,289
+BRG-002,Bata ringan,m2,2022-10,269
+BRG-002,Bata ringan,m2,2022-11,277
+BRG-002,Bata ringan,m2,2022-12,359
+BRG-002,Bata ringan,m2,2023-01,386
+BRG-002,Bata ringan,m2,2023-02,317
+BRG-002,Bata ringan,m2,2023-03,307
+BRG-002,Bata ringan,m2,2023-04,277
+BRG-002,Bata ringan,m2,2023-05,271
+BRG-002,Bata ringan,m2,2023-06,286
+BRG-002,Bata ringan,m2,2023-07,307
+BRG-002,Bata ringan,m2,2023-08,293
+BRG-002,Bata ringan,m2,2023-09,291
+BRG-002,Bata ringan,m2,2023-10,328
+BRG-002,Bata ringan,m2,2023-11,308
+BRG-002,Bata ringan,m2,2023-12,409
+BRG-003,Besi beton polos 6 mm,batang,2022-01,930
+BRG-003,Besi beton polos 6 mm,batang,2022-02,828
+BRG-003,Besi beton polos 6 mm,batang,2022-03,769
+BRG-003,Besi beton polos 6 mm,batang,2022-04,835
+BRG-003,Besi beton polos 6 mm,batang,2022-05,842
+BRG-003,Besi beton polos 6 mm,batang,2022-06,790
+BRG-003,Besi beton polos 6 mm,batang,2022-07,729
+BRG-003,Besi beton polos 6 mm,batang,2022-08,818
+BRG-003,Besi beton polos 6 mm,batang,2022-09,659
+BRG-003,Besi beton polos 6 mm,batang,2022-10,742
+BRG-003,Besi beton polos 6 mm,batang,2022-11,682
+BRG-003,Besi beton polos 6 mm,batang,2022-12,830
+BRG-003,Besi beton polos 6 mm,batang,2023-01,872
+BRG-003,Besi beton polos 6 mm,batang,2023-02,895
+BRG-003,Besi beton polos 6 mm,batang,2023-03,719
+BRG-003,Besi beton polos 6 mm,batang,2023-04,740
+BRG-003,Besi beton polos 6 mm,batang,2023-05,870
+BRG-003,Besi beton polos 6 mm,batang,2023-06,684
+BRG-003,Besi beton polos 6 mm,batang,2023-07,753
+BRG-003,Besi beton polos 6 mm,batang,2023-08,753
+BRG-003,Besi beton polos 6 mm,batang,2023-09,731
+BRG-003,Besi beton polos 6 mm,batang,2023-10,756
+BRG-003,Besi beton polos 6 mm,batang,2023-11,637
+BRG-003,Besi beton polos 6 mm,batang,2023-12,855
+BRG-004,Keramik 40x40 putih,dus,2022-01,725
+BRG-004,Keramik 40x40 putih,dus,2022-02,695
+BRG-004,Keramik 40x40 putih,dus,2022-03,816
+BRG-004,Keramik 40x40 putih,dus,2022-04,586
+BRG-004,Keramik 40x40 putih,dus,2022-05,477
+BRG-004,Keramik 40x40 putih,dus,2022-06,650
+BRG-004,Keramik 40x40 putih,dus,2022-07,537
+BRG-004,Keramik 40x40 putih,dus,2022-08,714
+BRG-004,Keramik 40x40 putih,dus,2022-09,643
+BRG-004,Keramik 40x40 putih,dus,2022-10,687
+BRG-004,Keramik 40x40 putih,dus,2022-11,619
+BRG-004,Keramik 40x40 putih,dus,2022-12,752
+BRG-004,Keramik 40x40 putih,dus,2023-01,676
+BRG-004,Keramik 40x40 putih,dus,2023-02,351
+BRG-004,Keramik 40x40 putih,dus,2023-03,724
+BRG-004,Keramik 40x40 putih,dus,2023-04,521
+BRG-004,Keramik 40x40 putih,dus,2023-05,656
+BRG-004,Keramik 40x40 putih,dus,2023-06,699
+BRG-004,Keramik 40x40 putih,dus,2023-07,789
+BRG-004,Keramik 40x40 putih,dus,2023-08,686
+BRG-004,Keramik 40x40 putih,dus,2023-09,693
+BRG-004,Keramik 40x40 putih,dus,2023-10,546
+BRG-004,Keramik 40x40 putih,dus,2023-11,681
+BRG-004,Keramik 40x40 putih,dus,2023-12,677
+BRG-005,Triplek 3 mm,lembar,2022-01,374
+BRG-005,Triplek 3 mm,lembar,2022-02,393
+BRG-005,Triplek 3 mm,lembar,2022-03,397
+BRG-005,Triplek 3 mm,lembar,2022-04,394
+BRG-005,Triplek 3 mm,lembar,2022-05,307
+BRG-005,Triplek 3 mm,lembar,2022-06,476
+BRG-005,Triplek 3 mm,lembar,2022-07,370
+BRG-005,Triplek 3 mm,lembar,2022-08,449
+BRG-005,Triplek 3 mm,lembar,2022-09,369
+BRG-005,Triplek 3 mm,lembar,2022-10,381
+BRG-005,Triplek 3 mm,lembar,2022-11,379
+BRG-005,Triplek 3 mm,lembar,2022-12,398
+BRG-005,Triplek 3 mm,lembar,2023-01,393
+BRG-005,Triplek 3 mm,lembar,2023-02,232
+BRG-005,Triplek 3 mm,lembar,2023-03,410
+BRG-005,Triplek 3 mm,lembar,2023-04,330
+BRG-005,Triplek 3 mm,lembar,2023-05,374
+BRG-005,Triplek 3 mm,lembar,2023-06,477
+BRG-005,Triplek 3 mm,lembar,2023-07,438
+BRG-005,Triplek 3 mm,lembar,2023-08,479
+BRG-005,Triplek 3 mm,lembar,2023-09,408
+BRG-005,Triplek 3 mm,lembar,2023-10,326
+BRG-005,Triplek 3 mm,lembar,2023-11,416
+BRG-005,Triplek 3 mm,lembar,2023-12,391
